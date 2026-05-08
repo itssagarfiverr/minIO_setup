@@ -269,6 +269,9 @@ server {
 }
 ```
 
+nano /etc/default/minio
+MINIO_BROWSER_REDIRECT_URL=https://s3.greathost.in
+
 Enable:
 
 ```bash id="t6u4zx"
