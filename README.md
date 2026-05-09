@@ -300,6 +300,29 @@ chmod +x /usr/local/bin/mc
 
 ---
 
+## aaPanel me VPS haina to yahi karna hai
+
+ufw allow 22/tcp
+ufw allow 80/tcp
+ufw allow 443/tcp
+ufw allow 8888/tcp
+ufw reload
+wget https://dl.min.io/client/mc/release/linux-amd64/mc
+chmod +x mc
+mv mc /usr/local/bin/
+mc --version
+
+new minIO server setup hone ke baad vps panel par chalao
+mc alias set ALIAS_UNIQUE_REGION http://IP:9000 admin pass
+
+mc admin info myminio
+nano /www/server/php/83/etc/php.ini
+find disable_functions and remvoe this "passthru,exec,system,shell_exec,popen,proc_open"
+php -r "var_dump(function_exists('exec'));"
+bt restart
+nginx -t
+bt reload
+
 # 15. Connect MC
 
 ```bash id="g3w8uh"
