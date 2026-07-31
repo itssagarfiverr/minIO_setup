@@ -287,7 +287,9 @@ https://bucket.s3.greathost.in/file.jpg
 
 ---
 
-# 14. Install MC Client
+##BB https lagana hai cat /etc/nginx/sites-enabled/minio
+
+# 14. Install MC Client yahja se vps ka kam shuru
 
 ```bash id="j4d7qe"
 wget https://dl.min.io/client/mc/release/linux-amd64/mc \
